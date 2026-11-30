@@ -13,7 +13,7 @@ const SITE_URL = "https://www.coachdiscounts.com"
 const SITE_NAME = "Coach Discounts"
 const TITLE = "The Coach Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on Black Friday handbags, leather wallets, and Christmas gift sets this holiday season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden discount codes on holiday handbags, leather wallets, and Christmas gift sets this holiday season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
     "Coach promo code",
     "Coach discounts",
     "Coach deals",
-    "Coach Black Friday deals",
-    "Coach Black Friday sale",
+    "Coach Christmas deals",
+    "Coach holiday deals",
     "Coach Christmas gifts",
     "Coach holiday sale",
     "Coach handbag deals",
     "Coach wallet deals",
-    "Black Friday handbag deals",
+    "Christmas handbag deals",
     "leather bag charms stocking stuffers",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],

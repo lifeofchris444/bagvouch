@@ -39,7 +39,7 @@ const STEPS = [
 
 const CATEGORIES = [
   {
-    t: "Holiday Handbags",
+    t: "Handbags",
     d: "Shoulder bags, totes, and crossbodies in signature leather at their lowest prices.",
     icon: "M5 8h14l-1 12H6L5 8z M9 8V6a3 3 0 016 0v2",
   },
@@ -49,7 +49,7 @@ const CATEGORIES = [
     icon: "M3 7h18v12H3z M3 11h18 M16 15h2",
   },
   {
-    t: "Christmas Gift Sets",
+    t: "Gift Sets",
     d: "Boxed leather accessories and fragrance sets for everyone on your list.",
     icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
   },
@@ -279,8 +279,8 @@ export default function CoachRewardLander() {
               {"The Coach Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on holiday handbags, leather wallets,
-              and Christmas gift sets this holiday season.
+              Discover how shoppers are unlocking hidden discount codes on handbags, leather wallets, and gift
+              sets in time for Christmas.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>

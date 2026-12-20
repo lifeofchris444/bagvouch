@@ -1,5 +1,9 @@
-import CoachRewardLander from "@/components/coach-lander"
+import CoachLander from "@/components/target-lander"
 
-export default function Page() {
-  return <CoachRewardLander />
+export default function Home() {
+  return (
+    <main>
+      <CoachLander />
+    </main>
+  )
 }

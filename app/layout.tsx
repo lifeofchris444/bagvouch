@@ -10,31 +10,17 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.coachdiscounts.com"
-const SITE_NAME = "Coach $750 Gift Card"
-const TITLE = "Coach Gift Card"
+const SITE_NAME = "Coach Discounts"
+const TITLE = "Coach Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Follow the steps below to receive your $750 gift card. Complete each step to qualify. Verification is required before your $750 gift card is issued."
+  "Discover how shoppers are unlocking hidden discounts on handbags, wallets, shoes, accessories and more."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: [
-    "Coach $750 gift card",
-    "Coach gift card",
-    "Coach promo code",
-    "Coach deals",
-    "Coach $750 gift card program",
-    "Coach holiday savings",
-    "handbags",
-    "wallets",
-    "shoes",
-    "accessories",
-    "leather goods",
-    "ready-to-wear",
-    "holiday shopping deals",
-  ],
+  keywords: ["Coach discounts", "Coach deals", "Coach discount program", "Coach savings", "handbags", "wallets", "shoes", "accessories", "leather goods", "ready-to-wear", "shopping deals"],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
@@ -60,20 +46,11 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: SITE_NAME,
     locale: "en_US",
-    images: [
-      {
-        url: "/images/coach-gift-card.png",
-        width: 1168,
-        height: 880,
-        alt: "Coach $750 gift card with a brown ribbon and bow",
-      },
-    ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/images/coach-gift-card.png"],
   },
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
